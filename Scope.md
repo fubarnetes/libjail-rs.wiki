@@ -1,3 +1,5 @@
+To keep things small and clean, the scope of `libjail-rs` is kept as small as possible.
+
 # In Scope
 
 everything runtime-related:
