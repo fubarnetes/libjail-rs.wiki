@@ -5,7 +5,9 @@ everything runtime-related:
 * Inspecting and manipulating volatile jail state:
   * parameters
   * resource limits
-* Networking interface to host
+* Networking interfaces to host
+  * Setting IP Addresses vor non-`VNET` jails
+  * `VNET`
 
 # Out of Scope
 * Everything filesystem-related
